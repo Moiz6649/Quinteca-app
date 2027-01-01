@@ -1,0 +1,55 @@
+name: quinteca_home
+description: Quinteca smart home app - connects to the customer's Home Assistant controller.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_inappwebview: ^6.1.5
+  shared_preferences: ^2.3.3
+  url_launcher: ^6.3.1
+  wakelock_plus: ^1.2.8
+
+  material_ui: any
+  permission_handler: ^13.1.1
+  geolocator: ^14.2.0
+  battery_plus: ^7.1.2
+  device_info_plus: ^13.3.0
+  flutter_local_notifications: ^23.0.4
+  flutter_secure_storage: ^11.2.0
+  http: ^1.7.0
+  web_socket_channel: ^3.0.3
+  flutter_foreground_task: ^11.0.3
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.2
+  flutter_native_splash: ^2.4.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/brand/
+
+# App icon  ->  dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/brand/app_icon.png"
+  remove_alpha_ios: true
+  adaptive_icon_background: "#0E2A47"
+  adaptive_icon_foreground: "assets/brand/app_icon_foreground.png"
+  min_sdk_android: 21
+
+# Launch screen  ->  dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#0E2A47"
+  image: assets/brand/splash_logo.png
+  android_12:
+    color: "#0E2A47"
+    image: assets/brand/splash_android12.png
